@@ -1,0 +1,28 @@
+|--- HighBP <= 0.50
+|   |--- GenHlth <= 2.50
+|   |   |--- GenHlth <= 1.50
+|   |   |   |--- class: 0.0
+|   |   |--- GenHlth >  1.50
+|   |   |   |--- class: 0.0
+|   |--- GenHlth >  2.50
+|   |   |--- GenHlth <= 3.50
+|   |   |   |--- class: 0.0
+|   |   |--- GenHlth >  3.50
+|   |   |   |--- GenHlth <= 4.50
+|   |   |   |   |--- class: 1.0
+|   |   |   |--- GenHlth >  4.50
+|   |   |   |   |--- class: 1.0
+|--- HighBP >  0.50
+|   |--- GenHlth <= 2.50
+|   |   |--- GenHlth <= 1.50
+|   |   |   |--- class: 0.0
+|   |   |--- GenHlth >  1.50
+|   |   |   |--- class: 0.0
+|   |--- GenHlth >  2.50
+|   |   |--- GenHlth <= 3.50
+|   |   |   |--- class: 1.0
+|   |   |--- GenHlth >  3.50
+|   |   |   |--- GenHlth <= 4.50
+|   |   |   |   |--- class: 1.0
+|   |   |   |--- GenHlth >  4.50
+|   |   |   |   |--- class: 1.0

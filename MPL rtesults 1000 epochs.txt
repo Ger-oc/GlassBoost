@@ -1,0 +1,119 @@
+Epoch 10/1000, Loss: 0.6670
+Epoch 20/1000, Loss: 0.6264
+Epoch 30/1000, Loss: 0.5849
+Epoch 40/1000, Loss: 0.5537
+Epoch 50/1000, Loss: 0.5343
+Epoch 60/1000, Loss: 0.5237
+Epoch 70/1000, Loss: 0.5198
+Epoch 80/1000, Loss: 0.5163
+Epoch 90/1000, Loss: 0.5146
+Epoch 100/1000, Loss: 0.5131
+Epoch 110/1000, Loss: 0.5129
+Epoch 120/1000, Loss: 0.5108
+Epoch 130/1000, Loss: 0.5092
+Epoch 140/1000, Loss: 0.5092
+Epoch 150/1000, Loss: 0.5084
+Epoch 160/1000, Loss: 0.5078
+Epoch 170/1000, Loss: 0.5073
+Epoch 180/1000, Loss: 0.5063
+Epoch 190/1000, Loss: 0.5062
+Epoch 200/1000, Loss: 0.5059
+Epoch 210/1000, Loss: 0.5051
+Epoch 220/1000, Loss: 0.5043
+Epoch 230/1000, Loss: 0.5033
+Epoch 240/1000, Loss: 0.5035
+Epoch 250/1000, Loss: 0.5030
+Epoch 260/1000, Loss: 0.5022
+Epoch 270/1000, Loss: 0.5021
+Epoch 280/1000, Loss: 0.5022
+Epoch 290/1000, Loss: 0.5020
+Epoch 300/1000, Loss: 0.5015
+Epoch 310/1000, Loss: 0.5023
+Epoch 320/1000, Loss: 0.5012
+Epoch 330/1000, Loss: 0.4996
+Epoch 340/1000, Loss: 0.5001
+Epoch 350/1000, Loss: 0.5003
+Epoch 360/1000, Loss: 0.5000
+Epoch 370/1000, Loss: 0.4997
+Epoch 380/1000, Loss: 0.4981
+Epoch 390/1000, Loss: 0.5006
+Epoch 400/1000, Loss: 0.4987
+Epoch 410/1000, Loss: 0.4990
+Epoch 420/1000, Loss: 0.4992
+Epoch 430/1000, Loss: 0.4991
+Epoch 440/1000, Loss: 0.4986
+Epoch 450/1000, Loss: 0.4986
+Epoch 460/1000, Loss: 0.4976
+Epoch 470/1000, Loss: 0.4976
+Epoch 480/1000, Loss: 0.4976
+Epoch 490/1000, Loss: 0.4978
+Epoch 500/1000, Loss: 0.4970
+Epoch 510/1000, Loss: 0.4975
+Epoch 520/1000, Loss: 0.4972
+Epoch 530/1000, Loss: 0.4981
+Epoch 540/1000, Loss: 0.4968
+Epoch 550/1000, Loss: 0.4967
+Epoch 560/1000, Loss: 0.4968
+Epoch 570/1000, Loss: 0.4971
+Epoch 580/1000, Loss: 0.4960
+Epoch 590/1000, Loss: 0.4963
+Epoch 600/1000, Loss: 0.4957
+Epoch 610/1000, Loss: 0.4954
+Epoch 620/1000, Loss: 0.4957
+Epoch 630/1000, Loss: 0.4955
+Epoch 640/1000, Loss: 0.4958
+Epoch 650/1000, Loss: 0.4962
+Epoch 660/1000, Loss: 0.4950
+Epoch 670/1000, Loss: 0.4953
+Epoch 680/1000, Loss: 0.4943
+Epoch 690/1000, Loss: 0.4944
+Epoch 700/1000, Loss: 0.4943
+Epoch 710/1000, Loss: 0.4939
+Epoch 720/1000, Loss: 0.4944
+Epoch 730/1000, Loss: 0.4941
+Epoch 740/1000, Loss: 0.4942
+Epoch 750/1000, Loss: 0.4941
+Epoch 760/1000, Loss: 0.4941
+Epoch 770/1000, Loss: 0.4943
+Epoch 780/1000, Loss: 0.4938
+Epoch 790/1000, Loss: 0.4928
+Epoch 800/1000, Loss: 0.4926
+Epoch 810/1000, Loss: 0.4922
+Epoch 820/1000, Loss: 0.4926
+Epoch 830/1000, Loss: 0.4922
+Epoch 840/1000, Loss: 0.4934
+Epoch 850/1000, Loss: 0.4920
+Epoch 860/1000, Loss: 0.4910
+Epoch 870/1000, Loss: 0.4921
+Epoch 880/1000, Loss: 0.4917
+Epoch 890/1000, Loss: 0.4915
+Epoch 900/1000, Loss: 0.4906
+Epoch 910/1000, Loss: 0.4903
+Epoch 920/1000, Loss: 0.4919
+Epoch 930/1000, Loss: 0.4909
+Epoch 940/1000, Loss: 0.4910
+Epoch 950/1000, Loss: 0.4906
+Epoch 960/1000, Loss: 0.4907
+Epoch 970/1000, Loss: 0.4900
+Epoch 980/1000, Loss: 0.4899
+Epoch 990/1000, Loss: 0.4906
+Epoch 1000/1000, Loss: 0.4895
+Accuracy: 0.7526735698523171
+
+Classification Report:
+               precision    recall  f1-score   support
+
+         0.0       0.78      0.70      0.74     17673
+         1.0       0.73      0.80      0.76     17673
+
+    accuracy                           0.75     35346
+   macro avg       0.76      0.75      0.75     35346
+weighted avg       0.76      0.75      0.75     35346
+
+
+Confusion Matrix:
+ [[12400  5273]
+ [ 3469 14204]]
+ROC-AUC: 0.8287945166068827
+
+Process finished with exit code 0
